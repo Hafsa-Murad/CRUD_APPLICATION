@@ -1,0 +1,45 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+#main-title{
+    text-align: center;
+    background-color: #cb3a37;
+    color: #fff;
+    margin-bottom: 4px;
+    padding: 20px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+.box1 h1{
+    float: left;
+    display: flex;
+   
+}
+.box1 button{
+    float: right;
+    
+}
+#form-table{
+    margin-top: 20px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.container{
+    margin-top: 50px;
+}
+
+h6{
+    text-align: center;
+    
+}
+
